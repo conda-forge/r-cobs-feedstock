@@ -3,7 +3,7 @@
 
 package:
   name: r-cobs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3615093eda3f5ef8e6537357b30ec790eb0a4c64e43175b8244ec8f431533ea
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
